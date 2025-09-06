@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/api/aum/route": "app/api/aum/route.js",
+  "/api/charts/route": "app/api/charts/route.js",
+  "/api/stats/route": "app/api/stats/route.js",
+  "/api/sip/route": "app/api/sip/route.js"
+}
